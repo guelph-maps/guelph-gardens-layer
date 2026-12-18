@@ -54,9 +54,13 @@ def dataset_url(layer):
             f"&outSR=4326&f=geojson")
 
 
-# The service's own pages. Guelph's open-data catalogue has no stable item page
-# for these layers, so the FeatureServer URLs are what a reader is pointed at.
-POINTS_PAGE = f"{FEATURE_SERVER}/18"
+# The roster's page in Guelph's open-data catalogue, by item id (the
+# guelph::community-gardens slug follows the title). Not the FeatureServer URL:
+# by 2026-12-18 the City had disabled the Services Directory, so a browser gets
+# a 403 there, though the ?f= API the download uses still answers.
+POINTS_PAGE = "https://explore.guelph.ca/datasets/9ddd04a366aa4b6db91f0aff72f83a8c_18"
+# The polygons have no catalogue item (checked 2026-12-18), so the reader is
+# still pointed at the FeatureServer URL, which a browser now gets a 403 for.
 POLYGONS_PAGE = f"{FEATURE_SERVER}/28"
 # This layer REDISTRIBUTES City data as published tiles, and the licence
 # attaches a required attribution to that. It is carried on every page. See

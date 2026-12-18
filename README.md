@@ -1,7 +1,7 @@
 # Guelph Community Gardens Layer
 
 Turns the City of Guelph's two community-garden layers &mdash; the
-[Community Gardens](https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/18)
+[Community Gardens](https://explore.guelph.ca/datasets/9ddd04a366aa4b6db91f0aff72f83a8c_18)
 roster (points) and the
 [Community Gardens Polygons](https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/28)
 footprints &mdash; into map-tile layers that OpenStreetMap mappers can add to
