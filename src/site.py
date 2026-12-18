@@ -44,7 +44,6 @@ def build_site():
         "{{POLLINATOR_COUNT}}": f"{kinds.get('pollinator', 0):,}",
         "{{GITHUB_REPO}}": config.GITHUB_REPO,
         "{{POINTS_PAGE}}": config.POINTS_PAGE,
-        "{{POLYGONS_PAGE}}": config.POLYGONS_PAGE,
         "{{LICENSE_URL}}": config.LICENSE_URL,
         "{{LICENSE_NOTICE}}": config.LICENSE_NOTICE,
     }
@@ -113,7 +112,6 @@ def _build_gaps_page(build_date):
         "{{LICENSE_URL}}": config.LICENSE_URL,
         "{{LICENSE_NOTICE}}": config.LICENSE_NOTICE,
         "{{POINTS_PAGE}}": config.POINTS_PAGE,
-        "{{POLYGONS_PAGE}}": config.POLYGONS_PAGE,
     }
     for key, value in replacements.items():
         html = html.replace(key, value)

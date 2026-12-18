@@ -59,9 +59,8 @@ def dataset_url(layer):
 # by 2026-12-18 the City had disabled the Services Directory, so a browser gets
 # a 403 there, though the ?f= API the download uses still answers.
 POINTS_PAGE = "https://explore.guelph.ca/datasets/9ddd04a366aa4b6db91f0aff72f83a8c_18"
-# The polygons have no catalogue item (checked 2026-12-18), so the reader is
-# still pointed at the FeatureServer URL, which a browser now gets a 403 for.
-POLYGONS_PAGE = f"{FEATURE_SERVER}/28"
+# The polygons have no catalogue item (checked 2026-12-18) and their
+# FeatureServer page gives a browser a 403, so the pages name them unlinked.
 # This layer REDISTRIBUTES City data as published tiles, and the licence
 # attaches a required attribution to that. It is carried on every page. See
 # the README section "Licence"; it is a condition, not a courtesy.
